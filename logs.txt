@@ -1,0 +1,12 @@
+Fecha: Tue Oct 21 2025 16:36:49 GMT-0400 (Bolivia Time)
+Metodo: GET
+Ruta: /time
+
+Fecha: Tue Oct 21 2025 16:36:52 GMT-0400 (Bolivia Time)
+Metodo: GET
+Ruta: /
+
+Fecha: Tue Oct 21 2025 16:36:58 GMT-0400 (Bolivia Time)
+Metodo: GET
+Ruta: /about
+
